@@ -54,7 +54,7 @@
     "config/producers-v2.json": {
       "mode": "100644",
       "previous_sha256": "b011cd414d690f715572bed88054b0acf2fc18695dfebf2aef2e85cc9ba289c8",
-      "sha256": "08297c4fed21272a977eb6beeef0e61f7989d5f4eeda1fcbb080db031be71861"
+      "sha256": "76ff4ce2d67d71e7dce7c607b706ffe4289c9da69f76586ae8a6d638b46322b4"
     },
     "schemas/rollback-evidence-v1.schema.json": {
       "mode": "100644",
@@ -96,6 +96,11 @@
       "previous_sha256": null,
       "sha256": "c6b1778d187b5f3a22fdf1ead5347fe9b92f765e3eb13a7aa35365eb894229a8"
     },
+    "tests/test_producer_registry_v2.py": {
+      "mode": "100644",
+      "previous_sha256": "364ec63ad1403812ec8aae186f3e42e149e3c3d3463e1b1e33d8642580d16257",
+      "sha256": "4befc929e70c0334c03f1c4fe65292bb653a0da355af1a386564eeb40946aed7"
+    },
     "tests/test_selected_stable.py": {
       "mode": "100644",
       "previous_sha256": null,
@@ -128,5 +133,5 @@
     }
   },
   "schema_version": 1,
-  "scope": "Reviewed V2 selected Stable and incremental Fedora 44 Beta source changes; no PSOP activation authority"
+  "scope": "Reviewed V2 selected Stable, incremental Fedora 44 Beta and Ro-Store producer registration source changes; no PSOP activation authority"
 }
