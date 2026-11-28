@@ -13,6 +13,19 @@ class ProducerRegistryV2Tests(unittest.TestCase):
         self.v1 = ro_repo.load_producer_registry(self.root / "config/producers-v1.yaml")
         self.v2 = ro_repo.load_producer_registry(self.root / "config/producers-v2.json")
 
+    def test_v2_store_requires_exact_producer_and_complete_rpm_set(self):
+        policy = ro_repo.resolve_component_policy(
+            self.v2, "Project-Ro-ASD/Ro-Store", "ro-store"
+        )
+        self.assertEqual(policy["package_names"], ["ro-store"])
+        self.assertEqual(policy["architectures"], ["x86_64", "aarch64"])
+        self.assertTrue(policy["srpm_required"])
+        self.assertTrue(policy["require_complete_architecture_set"])
+        self.assertEqual(
+            policy["trusted_signer_workflow"],
+            "Project-Ro-ASD/Ro-Store/.github/workflows/release.yml",
+        )
+
     def test_v2_release_component_resolves_exact_policy(self):
         policy = ro_repo.resolve_component_policy(
             self.v2,
