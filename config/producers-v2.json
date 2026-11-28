@@ -4,6 +4,37 @@
   "fedora_package_names_file": "config/fedora-44-package-names.txt",
   "producers": [
     {
+      "repository": "Project-Ro-ASD/Ro-Store",
+      "owner": "Project-Ro-ASD/Ro-Store maintainers",
+      "components": [
+        {
+          "component": "ro-store",
+          "package_names": [
+            "ro-store"
+          ],
+          "architectures": [
+            "x86_64",
+            "aarch64"
+          ],
+          "risk_class": "normal-app",
+          "promotion_group": "ro-store",
+          "required_tests": [
+            "dependency-solve",
+            "clean-install",
+            "upgrade",
+            "file-conflict",
+            "rpmlint",
+            "smoke"
+          ],
+          "srpm_required": true,
+          "sbom_required": false,
+          "allow_fedora_override": false,
+          "trusted_signer_workflow": "Project-Ro-ASD/Ro-Store/.github/workflows/release.yml",
+          "require_complete_architecture_set": true
+        }
+      ]
+    },
+    {
       "repository": "Project-Ro-ASD/ro-Control",
       "owner": "Project-Ro-ASD/ro-Control maintainers",
       "components": [
