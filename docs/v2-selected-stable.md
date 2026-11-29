@@ -41,6 +41,10 @@ jobs pass. Dependency resolution uses only the composed Stable and official
 Fedora/updates; unselected Beta dependencies are unavailable. Missing required
 groups therefore fail closed and must be promoted independently first.
 
+The `ro-store` group is available after its producer registry admission and
+signed Beta publication. Its selection follows the same manual review, native
+Fedora 44 validation and protected Stable publication as other groups.
+
 No 7/14-day dwell gate applies to this manual path. Normal promotion policy and
 its evidence requirements remain unchanged.
 

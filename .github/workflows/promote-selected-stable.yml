@@ -19,6 +19,7 @@ name: Promote selected V2 group to Stable
           - ro-control
           - ro-installer
           - ro-kde-dolphin
+          - ro-store
       beta_snapshot_id:
         description: Expected current Beta snapshot ID
         required: true
