@@ -106,6 +106,7 @@ class SelectedGroupTests(unittest.TestCase):
         workflow = yaml.safe_load(text)
         self.assertEqual(list(workflow['on']), ['workflow_dispatch'])
         self.assertEqual(set(workflow['on']['workflow_dispatch']['inputs']), {'promotion_group', 'beta_snapshot_id', 'beta_publication_run', 'reason'})
+        self.assertIn('ro-store', workflow['on']['workflow_dispatch']['inputs']['promotion_group']['options'])
         jobs = workflow['jobs']
         self.assertEqual(jobs['publish']['environment'], 'repo-stable')
         self.assertIn('validate', jobs['publish']['needs'])

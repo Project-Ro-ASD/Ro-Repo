@@ -19,7 +19,7 @@
     ".github/workflows/promote-selected-stable.yml": {
       "mode": "100644",
       "previous_sha256": null,
-      "sha256": "7894f211af3e810defe6a9b636fc07e35d8278fc0cd836b2cb3a88858e25bde9"
+      "sha256": "d866b54dd3a902387422c62ba83414641eed11df615f570ed3c36746db00d5b5"
     },
     ".github/workflows/publish-component-beta.yml": {
       "mode": "100644",
@@ -104,7 +104,7 @@
     "tests/test_selected_stable.py": {
       "mode": "100644",
       "previous_sha256": null,
-      "sha256": "48c22b109f6c5de30a9fb15662710f267c8ec93b1c019e9797e2e8de1389897b"
+      "sha256": "ef4377d959209eb5bdaffb67d9cff3484df77974ddb83bb418c9829381ba96fb"
     },
     "tests/test_v2_candidate.py": {
       "mode": "100644",
