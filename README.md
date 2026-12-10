@@ -1,4 +1,13 @@
-# Ro-Repo V2
+# Ro-Repo (arşiv)
+
+> **Bu depo 26 Kasım 2026'da donduruldu ve arşivlenecek.** Ro-ASD paketleri
+> artık [Ro-Infrastructure](https://github.com/Project-Ro-ASD/Ro-Infrastructure)
+> hattıyla `packages.ro-asd.org` (R2) üzerinden dev → beta → stable kanallarında
+> yayımlanıyor; istemciler `ro-asd-repos` paketiyle bu kanalları kullanır.
+> Ro-Store kataloğu da her R2 snapshot'ının içinde üretiliyor.
+> Buradaki iş akışları kapatıldı; `repo.ro-asd.org` yeni paket almaz.
+
+## Ro-Repo V2 (tarihsel)
 
 Ro-Repo, Ro-ASD paketlerini kabul eden, merkezi olarak imzalayan ve degismez
 repository snapshot'lari (depo anlik goruntuleri) olusturan yayin aracidir.
